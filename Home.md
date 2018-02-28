@@ -5,7 +5,7 @@ Welcome to the go-pombase wiki!
 #### For each gene, finds a gene-to-MF annotation w/ extension “part_of(BP term)”, e.g. “part_of(GO:0010971)”.
 * If no MF found, find MF annotation w/ extension “has_direct_input” to a gene also in gene set.
 * If still no MF annotation, take any MF annotation for gene.
-* Grab all CC annotations for gene.
+* Grab CC annotations for a gene if it has a MF annotation containing an "occurs in(CC term)" in its extension field OR there is only one direct CC annotation for the gene.
 * The MF and CC annotations tied to a gene (enabled_by) make up an annoton.
 
 #### For each annoton:
